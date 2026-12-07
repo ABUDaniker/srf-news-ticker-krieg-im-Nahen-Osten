@@ -3,25 +3,25 @@
     "sourceUrl": "https://www.srf.ch/news/international/nahost-konflikt",
     "articles": [
         {
+            "title": "Israel:  Eisenkot will Netanjahu mit Notstandsregierung ablösen",
+            "lead": "",
+            "url": "https://www.srf.ch/news/international/nahost-konflikt",
+            "imageUrl": "",
+            "date": "Gestern, 21:49"
+        },
+        {
+            "title": "Mutmasslicher Huthi-Angriff auf Riad",
+            "lead": "",
+            "url": "https://www.srf.ch/news/international/nahost-konflikt",
+            "imageUrl": "",
+            "date": "Gestern, 17:00"
+        },
+        {
             "title": "Israel: Militärchef der Hamas in Gaza getötet",
             "lead": "",
             "url": "https://www.srf.ch/news/international/nahost-konflikt",
             "imageUrl": "",
-            "date": "7:21"
-        },
-        {
-            "title": "Angriff auf saudi-arabischen Hafen den Huthis angelastet",
-            "lead": "",
-            "url": "https://www.srf.ch/news/international/nahost-konflikt",
-            "imageUrl": "",
-            "date": "Gestern, 18:52"
-        },
-        {
-            "title": "Iran bereit für Diplomatie oder neuen Krieg",
-            "lead": "",
-            "url": "https://www.srf.ch/news/international/nahost-konflikt",
-            "imageUrl": "",
-            "date": "Gestern, 16:22"
+            "date": "Gestern, 7:21"
         }
     ]
 }
