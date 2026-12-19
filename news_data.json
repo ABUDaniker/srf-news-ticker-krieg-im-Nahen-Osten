@@ -3,25 +3,25 @@
     "sourceUrl": "https://www.srf.ch/news/international/nahost-konflikt",
     "articles": [
         {
-            "title": "Abzug von UNIFIL aus dem Südlibanon",
+            "title": "Huthi-Rebellen haben Kraftwerke in Saudi-Arabien angegriffen",
+            "lead": "",
+            "url": "https://www.srf.ch/news/international/nahost-konflikt",
+            "imageUrl": "",
+            "date": "14:45"
+        },
+        {
+            "title": "US-Demokraten planen Untersuchung zu Trumps Iran-Krieg",
+            "lead": "",
+            "url": "https://www.srf.ch/news/international/nahost-konflikt",
+            "imageUrl": "",
+            "date": "13:52"
+        },
+        {
+            "title": "Abzug von Unifil aus dem Südlibanon",
             "lead": "",
             "url": "https://www.srf.ch/news/international/nahost-konflikt",
             "imageUrl": "",
             "date": "3:45"
-        },
-        {
-            "title": "Widerstand gegen Eisenkot: Wie gefährlich ist die Lage in Israel?",
-            "lead": "",
-            "url": "https://www.srf.ch/news/international/nahost-konflikt",
-            "imageUrl": "",
-            "date": "Gestern, 22:06"
-        },
-        {
-            "title": "Warum Deutschland auf israelische Raketen setzt",
-            "lead": "",
-            "url": "https://www.srf.ch/news/international/nahost-konflikt",
-            "imageUrl": "",
-            "date": "Gestern, 21:05"
         }
     ]
 }
