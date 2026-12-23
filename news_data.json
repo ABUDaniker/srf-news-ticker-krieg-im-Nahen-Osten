@@ -3,25 +3,25 @@
     "sourceUrl": "https://www.srf.ch/news/international/nahost-konflikt",
     "articles": [
         {
+            "title": "Gadi Eisenkot hat Donald Trump in Florida getroffen",
+            "lead": "",
+            "url": "https://www.srf.ch/news/international/nahost-konflikt",
+            "imageUrl": "",
+            "date": "2:31"
+        },
+        {
             "title": "Bericht: 17 Tote bei Angriff auf Lager im Jemen",
             "lead": "",
             "url": "https://www.srf.ch/news/international/nahost-konflikt",
             "imageUrl": "",
-            "date": "19:06"
+            "date": "Gestern, 19:06"
         },
         {
             "title": "Irakische Regierung warnt USA",
             "lead": "",
             "url": "https://www.srf.ch/news/international/nahost-konflikt",
             "imageUrl": "",
-            "date": "18:02"
-        },
-        {
-            "title": "UNO erhöht Spendenaufruf für Gaza und Palästinensergebiete",
-            "lead": "",
-            "url": "https://www.srf.ch/news/international/nahost-konflikt",
-            "imageUrl": "",
-            "date": "16:56"
+            "date": "Gestern, 18:02"
         }
     ]
 }
