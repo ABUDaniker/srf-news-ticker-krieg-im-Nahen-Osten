@@ -3,25 +3,25 @@
     "sourceUrl": "https://www.srf.ch/news/international/nahost-konflikt",
     "articles": [
         {
+            "title": "Saba: Tote bei Angriff im Jemen",
+            "lead": "",
+            "url": "https://www.srf.ch/news/international/nahost-konflikt",
+            "imageUrl": "",
+            "date": "0:42"
+        },
+        {
             "title": "Gesundheitsministerium: 75&#039;000 palästinensische Tote",
             "lead": "",
             "url": "https://www.srf.ch/news/international/nahost-konflikt",
             "imageUrl": "",
-            "date": "13:14"
+            "date": "Gestern, 13:14"
         },
         {
             "title": "Iran: Keine Verhandlungen mit USA ohne Aufhebung von Sanktionen",
             "lead": "",
             "url": "https://www.srf.ch/news/international/nahost-konflikt",
             "imageUrl": "",
-            "date": "12:19"
-        },
-        {
-            "title": "Iran: Explosionen an drei Tankern in der Strasse von Hormus",
-            "lead": "",
-            "url": "https://www.srf.ch/news/international/nahost-konflikt",
-            "imageUrl": "",
-            "date": "8:26"
+            "date": "Gestern, 12:19"
         }
     ]
 }
