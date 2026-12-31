@@ -3,25 +3,25 @@
     "sourceUrl": "https://www.srf.ch/news/international/nahost-konflikt",
     "articles": [
         {
+            "title": "Saudi-Arabien: Rakete über Riad abgefangen",
+            "lead": "",
+            "url": "https://www.srf.ch/news/international/nahost-konflikt",
+            "imageUrl": "",
+            "date": "7:46"
+        },
+        {
+            "title": "Berichte: US-Regierung bespricht weitere Iran-Angriffe",
+            "lead": "",
+            "url": "https://www.srf.ch/news/international/nahost-konflikt",
+            "imageUrl": "",
+            "date": "7:10"
+        },
+        {
             "title": "Nach israelischem Angriff: Hisbollah bestreitet Waffentransport",
             "lead": "",
             "url": "https://www.srf.ch/news/international/nahost-konflikt",
             "imageUrl": "",
             "date": "Gestern, 20:01"
-        },
-        {
-            "title": "Jemen: Huthis und Regierung melden Angriffe mit zivilen Opfern",
-            "lead": "",
-            "url": "https://www.srf.ch/news/international/nahost-konflikt",
-            "imageUrl": "",
-            "date": "Gestern, 18:12"
-        },
-        {
-            "title": "Israel meldet Angriff auf Waffenlieferung für Hisbollah",
-            "lead": "",
-            "url": "https://www.srf.ch/news/international/nahost-konflikt",
-            "imageUrl": "",
-            "date": "Gestern, 15:56"
         }
     ]
 }
